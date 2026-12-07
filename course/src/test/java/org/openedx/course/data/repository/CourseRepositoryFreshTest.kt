@@ -97,6 +97,8 @@ class CourseRepositoryFreshTest {
             downloadDao = mockk<DownloadDao>(relaxed = true),
             preferencesManager = preferencesManager,
             networkConnection = networkConnection,
+            namespaces = mockk(),
+            databases = mockk(),
         )
         interactor = CourseInteractor(repository, networkConnection)
     }
